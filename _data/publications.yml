@@ -1,13 +1,49 @@
-- year: 2026
-  venue: NeurIPS 2026 STODY Workshop (Oral)
+- year: 2027
+  venue: ICLR 2027 + NeurIPS 2026 STODY Workshop (Oral, Best Paper Runner-Up)
   title: Normalizing Flow Maps
-  authors: F. M. Ruscio*, T. J. Hitge*, Z. Peng, D. Rehman, Z. W. Blasingame, M. M. Bronstein, N. M. Boffi, A.
-    Tong, A. J. Bose
-  link: https://openreview.net/forum?id=guBm2gNlxU
+  authors: F. M. Ruscio*, T. J. Hitge*, F. Z. Peng, D. Rehman, Z. W. Blasingame, N. M. Boffi, M. M. Bronstein,
+    A. Tong, A. J. Bose
+  link: https://arxiv.org/abs/2610.22711
   figure: ./assets/pubfigs/normalizing-flow-maps.jpg
   tags:
     - flow maps
   id: paper-0
+  areas:
+    - foundations
+- year: 2027
+  venue: ICLR 2027
+  title: Learned Relay Representations for Forward-Thinking Discrete Diffusion Models
+  authors: B. Rozonoyer*, J. Minniti*, D. Patel*, N. Band, A. J. Bose, T. G. J. Rudner, A. McCallum
+  link: https://arxiv.org/abs/2605.22967
+  figure: ./assets/pubfigs/2605.22967.jpg
+  tags:
+    - diffusion
+    - discrete
+  id: paper-5
+  areas:
+    - foundations
+- year: 2027
+  venue: ICLR 2027
+  title: On the Stability and Convergence of Flow Map Training
+  authors: I. Nath, T. Stanic, A. J. Bose, G. Gidel, Q. Bertrand
+  link: https://arxiv.org/abs/2610.20674
+  figure: ./assets/pubfigs/stability-convergence-flow-maps.jpg
+  tags:
+    - flow maps
+  id: paper-2
+  areas:
+    - foundations
+- year: 2027
+  venue: ICLR 2027
+  title: Simple Endpoint Reward Finetuning
+  authors: R. Passaro*, F. M. Ruscio*, I. Nath*, J. Lee, M. M. Bronstein, A. J. Bose, A. Tong
+  link: https://arxiv.org/abs/2611.36026
+  figure: ./assets/pubfigs/2611.36026.jpg
+  tags:
+    - reward finetuning
+    - diffusion
+    - SERF
+  id: paper-46
   areas:
     - foundations
 - year: 2026
@@ -19,17 +55,6 @@
   tags:
     - flow maps
   id: paper-1
-  areas:
-    - foundations
-- year: 2026
-  venue: NeurIPS 2026 STODY Workshop
-  title: On the Stability and Convergence of Flow Map Training
-  authors: I. Nath, M. Massias, A. J. Bose, G. Gidel, Q. Bertrand
-  link: https://openreview.net/forum?id=gRvMLsNENT
-  figure: ./assets/pubfigs/stability-convergence-flow-maps.jpg
-  tags:
-    - flow maps
-  id: paper-2
   areas:
     - foundations
 - year: 2026
@@ -55,18 +80,6 @@
   id: paper-4
   areas:
     - science
-    - foundations
-- year: 2026
-  venue: Preprint 2026
-  title: Learned Relay Representations for Forward-Thinking Discrete Diffusion Models
-  authors: B. Rozonoyer, J. Minniti, D. Patel, N. Band, A. J. Bose, T. G. J. Rudner, A. McCallum
-  link: https://arxiv.org/abs/2605.22967
-  figure: ./assets/pubfigs/2605.22967.jpg
-  tags:
-    - diffusion
-    - discrete
-  id: paper-5
-  areas:
     - foundations
 - year: 2026
   venue: NeurIPS 2026
